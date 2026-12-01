@@ -14,6 +14,14 @@ public class PlayerPause : MonoBehaviour
             transform.GetChild(0).gameObject.SetActive(
                 !transform.GetChild(0).gameObject.activeSelf
             );
+
+            //if (Time.timeScale > 0.0f)
+            //    Time.timeScale = 0.0f;
+            //else
+            //    Time.timeScale = 1.0f;
+
+            // Set time scale to 0 if paused, else, 1 to resume.
+            Time.timeScale = (Time.timeScale > 0.0f) ? 0.0f : 1.0f;
         }
     }
 
